@@ -21,6 +21,7 @@ def retrieve_common_info(query: str) -> list:
     🔵 Tahap Retrieval dalam RAG.
     """
     query_lower = query.lower()
+    query_words = [w for w in query_lower.split() if len(w) >= 3]
     all_docs = list(common_info_collection.find({}, {"_id": 0}))
 
     # 🟠 keyword mapping untuk handle variasi bahasa user
@@ -45,16 +46,33 @@ def retrieve_common_info(query: str) -> list:
     seen_ids = set()
 
     for doc in all_docs:
-        if doc["id"] in seen_ids:
+        topic_lower = doc["topic"].lower()
+        question_lower = doc["question"].lower()
+        answer_lower = doc["answer"].lower()
+
+        # 🔵 Prioritas 1: Full query / expanded keyword match
+        full_match = any(
+            kw in topic_lower or
+            kw in question_lower or
+            kw in answer_lower
+            for kw in expanded_keywords
+        )
+
+        if full_match and doc["id"] not in seen_ids:
+            matched.insert(0, doc)
+            seen_ids.add(doc["id"])
             continue
 
-        topic_match = any(kw in doc["topic"].lower() for kw in expanded_keywords)
-        question_match = any(kw in doc["question"].lower() for kw in expanded_keywords)
-        answer_match = any(kw in doc["answer"].lower() for kw in expanded_keywords)
-
-        if topic_match or question_match or answer_match:
-            matched.append(doc)
-            seen_ids.add(doc["id"])
+        # 🟡 Prioritas 2: Word for word match
+        for word in query_words:
+            if doc["id"] in seen_ids:
+                break
+            if (word in topic_lower or
+                word in question_lower or
+                word in answer_lower):
+                matched.append(doc)
+                seen_ids.add(doc["id"])
+                break
 
     if not matched:
         matched = all_docs
