@@ -1,0 +1,702 @@
+[
+    {
+        "id": "P001",
+        "name": "Samsung Galaxy A54",
+        "category": "Elektronik",
+        "price": 4500000,
+        "description": "Smartphone dengan layar Super AMOLED 6.4 inch, kamera 50MP, baterai 5000mAh, dan prosesor Exynos 1380.",
+        "tags": [
+            "smartphone",
+            "android",
+            "samsung",
+            "kamera",
+            "gaming"
+        ]
+    },
+    {
+        "id": "P002",
+        "name": "iPhone 14 128GB",
+        "category": "Elektronik",
+        "price": 11000000,
+        "description": "Smartphone Apple dengan chip A15 Bionic, layar 6.1 inch, kamera dual 12MP, dan fitur Emergency SOS.",
+        "tags": [
+            "smartphone",
+            "ios",
+            "apple",
+            "iphone",
+            "flagship"
+        ]
+    },
+    {
+        "id": "P003",
+        "name": "Laptop ASUS VivoBook 14",
+        "category": "Elektronik",
+        "price": 7500000,
+        "description": "Laptop ringan dengan prosesor Intel Core i5, RAM 8GB, SSD 512GB, layar 14 inch FHD.",
+        "tags": [
+            "laptop",
+            "kerja",
+            "pelajar",
+            "asus",
+            "portable"
+        ]
+    },
+    {
+        "id": "P004",
+        "name": "Earphone TWS Xiaomi Redmi Buds 4",
+        "category": "Elektronik",
+        "price": 350000,
+        "description": "True wireless earphone dengan noise cancellation, baterai tahan 20 jam, konektivitas Bluetooth 5.3.",
+        "tags": [
+            "earphone",
+            "tws",
+            "bluetooth",
+            "musik",
+            "xiaomi"
+        ]
+    },
+    {
+        "id": "P005",
+        "name": "Smart TV TCL 43 inch",
+        "category": "Elektronik",
+        "price": 3800000,
+        "description": "Android TV 43 inch dengan resolusi 4K, built-in Google Assistant, dan akses ke berbagai aplikasi streaming.",
+        "tags": [
+            "tv",
+            "smart tv",
+            "android tv",
+            "streaming",
+            "4k"
+        ]
+    },
+    {
+        "id": "P006",
+        "name": "Kaos Polos Cotton Combed 30s",
+        "category": "Fashion",
+        "price": 85000,
+        "description": "Kaos polos bahan cotton combed 30s, adem, nyaman dipakai sehari-hari, tersedia berbagai warna.",
+        "tags": [
+            "kaos",
+            "fashion",
+            "casual",
+            "cotton",
+            "unisex"
+        ]
+    },
+    {
+        "id": "P007",
+        "name": "Celana Chino Pria Slim Fit",
+        "category": "Fashion",
+        "price": 220000,
+        "description": "Celana chino pria slim fit berbahan twill stretch, nyaman dan elegan untuk kerja maupun casual.",
+        "tags": [
+            "celana",
+            "pria",
+            "chino",
+            "slim fit",
+            "kerja"
+        ]
+    },
+    {
+        "id": "P008",
+        "name": "Dress Midi Floral Wanita",
+        "category": "Fashion",
+        "price": 195000,
+        "description": "Dress midi motif bunga dengan bahan rayon lembut, cocok untuk acara santai maupun semi-formal.",
+        "tags": [
+            "dress",
+            "wanita",
+            "floral",
+            "casual",
+            "midi"
+        ]
+    },
+    {
+        "id": "P009",
+        "name": "Sepatu Sneakers Pria Vans Old Skool",
+        "category": "Fashion",
+        "price": 850000,
+        "description": "Sepatu sneakers klasik Vans Old Skool dengan upper canvas dan suede, sol waffle signature.",
+        "tags": [
+            "sepatu",
+            "sneakers",
+            "vans",
+            "pria",
+            "casual"
+        ]
+    },
+    {
+        "id": "P010",
+        "name": "Tas Ransel Laptop Eiger 20L",
+        "category": "Fashion",
+        "price": 450000,
+        "description": "Tas ransel kapasitas 20 liter dengan kompartemen laptop 15 inch, bahan water resistant.",
+        "tags": [
+            "tas",
+            "ransel",
+            "laptop",
+            "eiger",
+            "outdoor"
+        ]
+    },
+    {
+        "id": "P011",
+        "name": "Rice Cooker Cosmos CRJ-3268",
+        "category": "Rumah Tangga",
+        "price": 320000,
+        "description": "Rice cooker 1.8 liter dengan fitur keep warm otomatis, inner pot anti lengket, daya 400W.",
+        "tags": [
+            "rice cooker",
+            "dapur",
+            "masak",
+            "cosmos",
+            "rumah tangga"
+        ]
+    },
+    {
+        "id": "P012",
+        "name": "Blender Philips HR2041",
+        "category": "Rumah Tangga",
+        "price": 280000,
+        "description": "Blender 2 liter dengan motor 450W, pisau stainless steel, cocok untuk jus dan smoothie.",
+        "tags": [
+            "blender",
+            "dapur",
+            "jus",
+            "philips",
+            "masak"
+        ]
+    },
+    {
+        "id": "P013",
+        "name": "Kursi Gaming ErgoMax Pro",
+        "category": "Rumah Tangga",
+        "price": 1800000,
+        "description": "Kursi gaming ergonomis dengan sandaran kepala dan lumbar support, bahan PU leather, rangka besi.",
+        "tags": [
+            "kursi",
+            "gaming",
+            "ergonomis",
+            "kantor",
+            "rumah"
+        ]
+    },
+    {
+        "id": "P014",
+        "name": "Lampu LED Philips 10W",
+        "category": "Rumah Tangga",
+        "price": 45000,
+        "description": "Lampu LED hemat energi 10W setara 85W, cahaya putih terang, umur pakai hingga 15.000 jam.",
+        "tags": [
+            "lampu",
+            "led",
+            "hemat energi",
+            "philips",
+            "rumah"
+        ]
+    },
+    {
+        "id": "P015",
+        "name": "Dispenser Galon Bawah Miyako",
+        "category": "Rumah Tangga",
+        "price": 380000,
+        "description": "Dispenser galon bawah dengan fitur air panas dan dingin, kapasitas galon 19 liter, desain minimalis.",
+        "tags": [
+            "dispenser",
+            "galon",
+            "air minum",
+            "miyako",
+            "rumah tangga"
+        ]
+    },
+    {
+        "id": "P016",
+        "name": "Meja Belajar Lipat Portable",
+        "category": "Furnitur",
+        "price": 275000,
+        "description": "Meja belajar lipat portable dengan permukaan kayu MDF, kaki adjustable, cocok untuk kerja dari rumah.",
+        "tags": [
+            "meja",
+            "belajar",
+            "lipat",
+            "wfh",
+            "portable"
+        ]
+    },
+    {
+        "id": "P017",
+        "name": "Rak Buku Minimalis 5 Tingkat",
+        "category": "Furnitur",
+        "price": 420000,
+        "description": "Rak buku 5 tingkat dari kayu particle board, desain minimalis, kapasitas hingga 50 buku.",
+        "tags": [
+            "rak",
+            "buku",
+            "minimalis",
+            "furnitur",
+            "kayu"
+        ]
+    },
+    {
+        "id": "P018",
+        "name": "Bantal Memory Foam Premium",
+        "category": "Kamar Tidur",
+        "price": 185000,
+        "description": "Bantal memory foam yang menyesuaikan bentuk kepala dan leher, cover bahan tencel anti bakteri.",
+        "tags": [
+            "bantal",
+            "memory foam",
+            "tidur",
+            "premium",
+            "ergonomis"
+        ]
+    },
+    {
+        "id": "P019",
+        "name": "Seprai Set King Size 180x200",
+        "category": "Kamar Tidur",
+        "price": 230000,
+        "description": "Set seprai king size bahan katun 250 thread count, terdiri dari sprei, sarung bantal, dan sarung guling.",
+        "tags": [
+            "seprai",
+            "kasur",
+            "king size",
+            "katun",
+            "kamar tidur"
+        ]
+    },
+    {
+        "id": "P020",
+        "name": "Kamera Mirrorless Sony ZV-E10",
+        "category": "Elektronik",
+        "price": 8500000,
+        "description": "Kamera mirrorless APS-C 24.2MP, ideal untuk vlogging dan fotografi, lensa kit 16-50mm included.",
+        "tags": [
+            "kamera",
+            "mirrorless",
+            "sony",
+            "vlog",
+            "fotografi"
+        ]
+    },
+    {
+        "id": "P021",
+        "name": "Powerbank Baseus 20000mAh",
+        "category": "Elektronik",
+        "price": 320000,
+        "description": "Powerbank 20000mAh dengan fast charging 22.5W, dua port USB-A dan satu USB-C, desain slim.",
+        "tags": [
+            "powerbank",
+            "charger",
+            "baseus",
+            "fast charging",
+            "portable"
+        ]
+    },
+    {
+        "id": "P022",
+        "name": "Jam Tangan Casio MTP-V001",
+        "category": "Fashion",
+        "price": 350000,
+        "description": "Jam tangan analog pria Casio dengan tali kulit, water resistant 50m, desain klasik dan elegan.",
+        "tags": [
+            "jam tangan",
+            "casio",
+            "analog",
+            "pria",
+            "klasik"
+        ]
+    },
+    {
+        "id": "P023",
+        "name": "Kacamata Sunglasses Polarized",
+        "category": "Fashion",
+        "price": 120000,
+        "description": "Kacamata hitam polarized dengan frame TR90 ringan, lensa anti UV400, cocok untuk outdoor.",
+        "tags": [
+            "kacamata",
+            "sunglasses",
+            "polarized",
+            "outdoor",
+            "fashion"
+        ]
+    },
+    {
+        "id": "P024",
+        "name": "Mouse Wireless Logitech M185",
+        "category": "Elektronik",
+        "price": 180000,
+        "description": "Mouse wireless 2.4GHz dengan baterai tahan 12 bulan, DPI 1000, desain ergonomis untuk tangan kanan.",
+        "tags": [
+            "mouse",
+            "wireless",
+            "logitech",
+            "komputer",
+            "kerja"
+        ]
+    },
+    {
+        "id": "P025",
+        "name": "Keyboard Mechanical Rexus MX5",
+        "category": "Elektronik",
+        "price": 550000,
+        "description": "Keyboard mechanical TKL dengan switch blue, backlight RGB, anti-ghosting, cocok untuk gaming dan kerja.",
+        "tags": [
+            "keyboard",
+            "mechanical",
+            "gaming",
+            "rgb",
+            "rexus"
+        ]
+    },
+    {
+        "id": "P026",
+        "name": "Headphone Sony WH-CH520",
+        "category": "Elektronik",
+        "price": 680000,
+        "description": "Headphone over-ear wireless Bluetooth 5.2, baterai tahan 50 jam, lipat ringkas untuk dibawa bepergian.",
+        "tags": [
+            "headphone",
+            "wireless",
+            "sony",
+            "musik",
+            "bluetooth"
+        ]
+    },
+    {
+        "id": "P027",
+        "name": "Tablet Xiaomi Pad 6",
+        "category": "Elektronik",
+        "price": 4200000,
+        "description": "Tablet 11 inch dengan prosesor Snapdragon 870, layar 144Hz, RAM 6GB, baterai 8840mAh.",
+        "tags": [
+            "tablet",
+            "xiaomi",
+            "android",
+            "gaming",
+            "pelajar"
+        ]
+    },
+    {
+        "id": "P028",
+        "name": "Smartwatch Samsung Galaxy Watch 4",
+        "category": "Elektronik",
+        "price": 2100000,
+        "description": "Smartwatch dengan fitur pemantauan kesehatan, ECG, GPS, kompatibel Android, tahan air 5ATM.",
+        "tags": [
+            "smartwatch",
+            "samsung",
+            "kesehatan",
+            "gps",
+            "wearable"
+        ]
+    },
+    {
+        "id": "P029",
+        "name": "Router WiFi TP-Link Archer C6",
+        "category": "Elektronik",
+        "price": 420000,
+        "description": "Router WiFi dual band AC1200, 4 antena eksternal, MU-MIMO, cocok untuk rumah dan kantor kecil.",
+        "tags": [
+            "router",
+            "wifi",
+            "tp-link",
+            "internet",
+            "networking"
+        ]
+    },
+    {
+        "id": "P030",
+        "name": "SSD External Samsung T7 500GB",
+        "category": "Elektronik",
+        "price": 980000,
+        "description": "SSD eksternal portable 500GB, kecepatan baca 1050MB/s, USB 3.2, desain compact dan ringan.",
+        "tags": [
+            "ssd",
+            "external",
+            "samsung",
+            "storage",
+            "portable"
+        ]
+    },
+    {
+        "id": "P031",
+        "name": "Jaket Bomber Pria Distro",
+        "category": "Fashion",
+        "price": 310000,
+        "description": "Jaket bomber pria bahan taslan anti angin, furing fleece hangat, tersedia berbagai warna.",
+        "tags": [
+            "jaket",
+            "bomber",
+            "pria",
+            "casual",
+            "distro"
+        ]
+    },
+    {
+        "id": "P032",
+        "name": "Hoodie Oversize Wanita",
+        "category": "Fashion",
+        "price": 175000,
+        "description": "Hoodie oversize wanita bahan fleece tebal, cocok untuk musim hujan, tersedia warna pastel dan gelap.",
+        "tags": [
+            "hoodie",
+            "oversize",
+            "wanita",
+            "casual",
+            "fleece"
+        ]
+    },
+    {
+        "id": "P033",
+        "name": "Sepatu Lari Nike Revolution 6",
+        "category": "Fashion",
+        "price": 950000,
+        "description": "Sepatu lari Nike dengan sol foam ringan, upper mesh breathable, cocok untuk jogging dan gym.",
+        "tags": [
+            "sepatu",
+            "lari",
+            "nike",
+            "olahraga",
+            "running"
+        ]
+    },
+    {
+        "id": "P034",
+        "name": "Topi Baseball Unisex",
+        "category": "Fashion",
+        "price": 75000,
+        "description": "Topi baseball unisex bahan canvas, strap adjustable, cocok untuk aktivitas outdoor dan casual.",
+        "tags": [
+            "topi",
+            "baseball",
+            "unisex",
+            "outdoor",
+            "casual"
+        ]
+    },
+    {
+        "id": "P035",
+        "name": "Dompet Kulit Pria RFID Blocking",
+        "category": "Fashion",
+        "price": 145000,
+        "description": "Dompet kulit pria slim dengan teknologi RFID blocking, slot kartu 6 buah, bahan genuine leather.",
+        "tags": [
+            "dompet",
+            "kulit",
+            "pria",
+            "rfid",
+            "slim"
+        ]
+    },
+    {
+        "id": "P036",
+        "name": "Panci Presto Miyako 4 Liter",
+        "category": "Rumah Tangga",
+        "price": 285000,
+        "description": "Panci presto 4 liter dengan katup pengaman ganda, bahan stainless steel food grade, hemat gas.",
+        "tags": [
+            "panci",
+            "presto",
+            "dapur",
+            "miyako",
+            "masak"
+        ]
+    },
+    {
+        "id": "P037",
+        "name": "Setrika Uap Philips GC1905",
+        "category": "Rumah Tangga",
+        "price": 260000,
+        "description": "Setrika uap dengan soleplate SteamGlide, daya 1800W, tangki air 300ml, anti drip.",
+        "tags": [
+            "setrika",
+            "uap",
+            "philips",
+            "rumah tangga",
+            "pakaian"
+        ]
+    },
+    {
+        "id": "P038",
+        "name": "Vacuum Cleaner Portable Xiaomi",
+        "category": "Rumah Tangga",
+        "price": 520000,
+        "description": "Vacuum cleaner portable nirkabel dengan daya hisap 16000Pa, baterai 25 menit, filter HEPA.",
+        "tags": [
+            "vacuum",
+            "cleaner",
+            "xiaomi",
+            "portable",
+            "rumah tangga"
+        ]
+    },
+    {
+        "id": "P039",
+        "name": "Teko Listrik Oxone 1.8 Liter",
+        "category": "Rumah Tangga",
+        "price": 115000,
+        "description": "Teko listrik 1.8 liter dengan auto shut-off, indikator level air, daya 1500W, bodi stainless.",
+        "tags": [
+            "teko",
+            "listrik",
+            "oxone",
+            "dapur",
+            "air panas"
+        ]
+    },
+    {
+        "id": "P040",
+        "name": "Cermin Dinding Bulat 50cm",
+        "category": "Rumah Tangga",
+        "price": 135000,
+        "description": "Cermin dinding bulat diameter 50cm dengan frame rotan natural, cocok untuk dekorasi minimalis.",
+        "tags": [
+            "cermin",
+            "dinding",
+            "dekorasi",
+            "rotan",
+            "minimalis"
+        ]
+    },
+    {
+        "id": "P041",
+        "name": "Sofa Minimalis 2 Seater",
+        "category": "Furnitur",
+        "price": 2400000,
+        "description": "Sofa 2 seater bahan fabric lembut, rangka kayu solid, desain minimalis modern, tersedia 3 warna.",
+        "tags": [
+            "sofa",
+            "furnitur",
+            "minimalis",
+            "ruang tamu",
+            "2 seater"
+        ]
+    },
+    {
+        "id": "P042",
+        "name": "Lemari Pakaian 3 Pintu Olympic",
+        "category": "Furnitur",
+        "price": 1650000,
+        "description": "Lemari pakaian 3 pintu dengan cermin, bahan particle board anti lembab, kapasitas besar.",
+        "tags": [
+            "lemari",
+            "pakaian",
+            "olympic",
+            "furnitur",
+            "kamar tidur"
+        ]
+    },
+    {
+        "id": "P043",
+        "name": "Kasur Busa Inofoam 160x200",
+        "category": "Kamar Tidur",
+        "price": 980000,
+        "description": "Kasur busa rebonded 160x200cm ketebalan 20cm, density tinggi, cover jacquard anti bakteri.",
+        "tags": [
+            "kasur",
+            "busa",
+            "inofoam",
+            "queen",
+            "tidur"
+        ]
+    },
+    {
+        "id": "P044",
+        "name": "Guling Bulu Angsa Sintetis",
+        "category": "Kamar Tidur",
+        "price": 95000,
+        "description": "Guling isi bulu angsa sintetis hypoallergenic, cover katun 300 thread count, ukuran 40x120cm.",
+        "tags": [
+            "guling",
+            "bulu angsa",
+            "tidur",
+            "kamar tidur",
+            "hypoallergenic"
+        ]
+    },
+    {
+        "id": "P045",
+        "name": "Karpet Anti Slip 120x180cm",
+        "category": "Rumah Tangga",
+        "price": 210000,
+        "description": "Karpet 120x180cm motif geometris, bahan microfiber lembut, lapisan bawah anti slip, mudah dibersihkan.",
+        "tags": [
+            "karpet",
+            "anti slip",
+            "dekorasi",
+            "ruang tamu",
+            "microfiber"
+        ]
+    },
+    {
+        "id": "P046",
+        "name": "Action Camera Insta360 GO 3",
+        "category": "Elektronik",
+        "price": 5200000,
+        "description": "Action camera ultra compact 2.7K, stabilisasi FlowState, tahan air 10m, baterai case 170 menit.",
+        "tags": [
+            "action camera",
+            "insta360",
+            "vlog",
+            "outdoor",
+            "waterproof"
+        ]
+    },
+    {
+        "id": "P047",
+        "name": "Drone DJI Mini 2 SE",
+        "category": "Elektronik",
+        "price": 4800000,
+        "description": "Drone ringan 249g dengan kamera 2.7K, jangkauan 10km, tahan angin level 5, waktu terbang 31 menit.",
+        "tags": [
+            "drone",
+            "dji",
+            "kamera",
+            "aerial",
+            "fotografi"
+        ]
+    },
+    {
+        "id": "P048",
+        "name": "Sepeda Lipat Polygon Urbano 3",
+        "category": "Olahraga",
+        "price": 3200000,
+        "description": "Sepeda lipat 20 inch dengan 7 kecepatan Shimano, rangka aluminium alloy, cocok untuk komuter.",
+        "tags": [
+            "sepeda",
+            "lipat",
+            "polygon",
+            "komuter",
+            "olahraga"
+        ]
+    },
+    {
+        "id": "P049",
+        "name": "Matras Yoga TPE 6mm",
+        "category": "Olahraga",
+        "price": 165000,
+        "description": "Matras yoga bahan TPE eco-friendly, ketebalan 6mm, permukaan anti slip, ringan dan mudah digulung.",
+        "tags": [
+            "matras",
+            "yoga",
+            "olahraga",
+            "tpe",
+            "fitness"
+        ]
+    },
+    {
+        "id": "P050",
+        "name": "Dumbbell Set Adjustable 20kg",
+        "category": "Olahraga",
+        "price": 480000,
+        "description": "Set dumbbell adjustable total 20kg (2x10kg), pelat besi chrome, handle anti slip, cocok untuk home gym.",
+        "tags": [
+            "dumbbell",
+            "gym",
+            "olahraga",
+            "fitness",
+            "home gym"
+        ]
+    }
+]

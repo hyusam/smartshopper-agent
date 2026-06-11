@@ -1,0 +1,182 @@
+[
+    {
+        "id": "CI001",
+        "topic": "pengiriman",
+        "question": "Berapa lama estimasi pengiriman?",
+        "answer": "Estimasi pengiriman tergantung lokasi tujuan. Untuk Pulau Jawa 2-3 hari kerja, Sumatera dan Bali 3-5 hari kerja, Kalimantan dan Sulawesi 5-7 hari kerja, serta Papua dan kepulauan terpencil 7-14 hari kerja."
+    },
+    {
+        "id": "CI002",
+        "topic": "pengiriman",
+        "question": "Apa saja jasa pengiriman yang tersedia?",
+        "answer": "Kami bekerja sama dengan beberapa jasa pengiriman terpercaya yaitu JNE, J&T Express, SiCepat, Anteraja, dan GoSend untuk pengiriman same-day di kota tertentu."
+    },
+    {
+        "id": "CI003",
+        "topic": "pengiriman",
+        "question": "Apakah bisa melacak status pengiriman?",
+        "answer": "Ya, kamu bisa melacak pengiriman melalui menu 'Pesanan Saya' di aplikasi atau website kami. Nomor resi akan dikirimkan via email dan WhatsApp setelah pesanan diproses oleh seller."
+    },
+    {
+        "id": "CI004",
+        "topic": "pengiriman",
+        "question": "Apakah ada layanan pengiriman same-day?",
+        "answer": "Layanan same-day delivery tersedia untuk area Jakarta, Surabaya, Bandung, dan Medan menggunakan GoSend atau GrabExpress. Pesanan harus dilakukan sebelum pukul 12.00 siang."
+    },
+    {
+        "id": "CI005",
+        "topic": "pengiriman",
+        "question": "Berapa biaya ongkos kirim?",
+        "answer": "Biaya ongkos kirim dihitung berdasarkan berat paket dan jarak pengiriman. Kamu bisa cek estimasi ongkir di halaman checkout sebelum melakukan pembayaran. Kami juga sering mengadakan promo gratis ongkir."
+    },
+    {
+        "id": "CI006",
+        "topic": "pembayaran",
+        "question": "Metode pembayaran apa saja yang tersedia?",
+        "answer": "Kami menerima berbagai metode pembayaran: transfer bank (BCA, Mandiri, BNI, BRI), kartu kredit/debit Visa dan Mastercard, dompet digital (GoPay, OVO, Dana, ShopeePay), serta bayar di tempat (COD) untuk area tertentu."
+    },
+    {
+        "id": "CI007",
+        "topic": "pembayaran",
+        "question": "Apakah tersedia cicilan 0%?",
+        "answer": "Ya, cicilan 0% tersedia untuk pembelian menggunakan kartu kredit BCA, Mandiri, BNI, dan CIMB Niaga dengan minimum transaksi Rp500.000. Tenor cicilan tersedia 3, 6, dan 12 bulan."
+    },
+    {
+        "id": "CI008",
+        "topic": "pembayaran",
+        "question": "Berapa lama batas waktu pembayaran setelah checkout?",
+        "answer": "Batas waktu pembayaran adalah 24 jam setelah order dibuat. Jika pembayaran tidak diterima dalam waktu tersebut, pesanan akan otomatis dibatalkan dan kamu perlu membuat pesanan baru."
+    },
+    {
+        "id": "CI009",
+        "topic": "pembayaran",
+        "question": "Apakah transaksi di platform ini aman?",
+        "answer": "Ya, semua transaksi dilindungi dengan enkripsi SSL 256-bit. Kami tidak menyimpan data kartu kredit kamu secara langsung. Seluruh proses pembayaran diproses melalui payment gateway bersertifikat PCI DSS."
+    },
+    {
+        "id": "CI010",
+        "topic": "pembayaran",
+        "question": "Bagaimana jika pembayaran sudah dilakukan tapi pesanan tidak terkonfirmasi?",
+        "answer": "Jika pembayaran sudah dilakukan namun pesanan belum terkonfirmasi dalam 1 jam, segera hubungi tim customer service kami dengan menyertakan bukti pembayaran. Kami akan memverifikasi dan mengkonfirmasi pesananmu dalam 2 jam kerja."
+    },
+    {
+        "id": "CI011",
+        "topic": "refund",
+        "question": "Bagaimana cara mengajukan refund?",
+        "answer": "Untuk mengajukan refund, masuk ke menu 'Pesanan Saya', pilih pesanan yang ingin di-refund, klik 'Ajukan Pengembalian', lalu isi formulir dengan alasan dan foto bukti. Tim kami akan memproses permintaan dalam 1-3 hari kerja."
+    },
+    {
+        "id": "CI012",
+        "topic": "refund",
+        "question": "Berapa lama proses refund?",
+        "answer": "Proses refund membutuhkan waktu 3-7 hari kerja setelah permintaan disetujui. Dana akan dikembalikan ke metode pembayaran asal. Untuk transfer bank bisa memakan waktu tambahan 1-2 hari tergantung kebijakan bank."
+    },
+    {
+        "id": "CI013",
+        "topic": "refund",
+        "question": "Kondisi apa saja yang memenuhi syarat untuk refund?",
+        "answer": "Refund dapat diajukan jika: produk tidak sesuai deskripsi, produk rusak atau cacat saat diterima, produk salah kirim, atau pesanan tidak sampai dalam batas waktu yang dijanjikan. Pengajuan harus dilakukan maksimal 3 hari setelah barang diterima."
+    },
+    {
+        "id": "CI014",
+        "topic": "refund",
+        "question": "Apakah ongkos kirim dikembalikan saat refund?",
+        "answer": "Ongkos kirim dikembalikan jika refund disebabkan oleh kesalahan seller atau produk cacat. Jika refund karena alasan pribadi pembeli, ongkos kirim tidak dapat dikembalikan."
+    },
+    {
+        "id": "CI015",
+        "topic": "refund",
+        "question": "Bisakah refund dilakukan dalam bentuk voucher toko?",
+        "answer": "Ya, kamu bisa memilih refund dalam bentuk voucher toko dengan nilai tambahan 5% sebagai kompensasi. Voucher berlaku 30 hari dan dapat digunakan untuk semua kategori produk."
+    },
+    {
+        "id": "CI016",
+        "topic": "cara_beli",
+        "question": "Bagaimana cara melakukan pembelian?",
+        "answer": "Cara berbelanja: (1) Cari produk yang diinginkan, (2) Klik 'Tambah ke Keranjang' atau 'Beli Sekarang', (3) Pilih variasi produk jika ada, (4) Masukkan alamat pengiriman, (5) Pilih jasa pengiriman, (6) Pilih metode pembayaran, (7) Konfirmasi pesanan."
+    },
+    {
+        "id": "CI017",
+        "topic": "cara_beli",
+        "question": "Apakah perlu membuat akun untuk berbelanja?",
+        "answer": "Ya, kamu perlu membuat akun untuk berbelanja. Pendaftaran gratis dan hanya membutuhkan email atau nomor HP. Akun diperlukan untuk melacak pesanan, menyimpan alamat, dan menikmati promo member."
+    },
+    {
+        "id": "CI018",
+        "topic": "cara_beli",
+        "question": "Bagaimana cara menggunakan kode voucher?",
+        "answer": "Masukkan kode voucher di kolom 'Kode Promo' pada halaman checkout sebelum melakukan pembayaran. Pastikan voucher masih berlaku dan memenuhi syarat minimum pembelian. Diskon akan otomatis terpotong dari total harga."
+    },
+    {
+        "id": "CI019",
+        "topic": "cara_beli",
+        "question": "Apakah bisa memesan lebih dari satu produk sekaligus?",
+        "answer": "Ya, kamu bisa menambahkan beberapa produk ke keranjang belanja dan membelinya sekaligus. Namun perlu diperhatikan bahwa produk dari seller berbeda akan memiliki ongkos kirim terpisah."
+    },
+    {
+        "id": "CI020",
+        "topic": "cara_beli",
+        "question": "Bagaimana cara membatalkan pesanan?",
+        "answer": "Pesanan dapat dibatalkan selama status masih 'Menunggu Pembayaran' atau 'Diproses'. Masuk ke 'Pesanan Saya', pilih pesanan, klik 'Batalkan Pesanan', dan pilih alasan pembatalan. Pesanan yang sudah dikirim tidak dapat dibatalkan."
+    },
+    {
+        "id": "CI021",
+        "topic": "garansi",
+        "question": "Apakah produk elektronik memiliki garansi?",
+        "answer": "Ya, semua produk elektronik yang dijual di platform kami memiliki garansi resmi dari distributor atau produsen. Masa garansi bervariasi, umumnya 1-2 tahun. Detail garansi tercantum di halaman produk masing-masing."
+    },
+    {
+        "id": "CI022",
+        "topic": "garansi",
+        "question": "Bagaimana cara klaim garansi?",
+        "answer": "Untuk klaim garansi, siapkan bukti pembelian dan kartu garansi. Hubungi service center resmi merek produk atau seller toko kami. Untuk produk tertentu, kami menyediakan layanan pick-up untuk dikirim ke service center."
+    },
+    {
+        "id": "CI023",
+        "topic": "garansi",
+        "question": "Apakah ada garansi toko selain garansi resmi?",
+        "answer": "Ya, kami menyediakan garansi toko selama 30 hari untuk semua produk. Garansi toko mencakup kerusakan akibat cacat produksi yang tidak tertangani garansi resmi. Klaim melalui menu 'Pesanan Saya' di aplikasi."
+    },
+    {
+        "id": "CI024",
+        "topic": "akun",
+        "question": "Bagaimana cara mengganti password akun?",
+        "answer": "Masuk ke menu 'Profil', pilih 'Pengaturan Akun', klik 'Ubah Password'. Masukkan password lama, lalu buat password baru minimal 8 karakter dengan kombinasi huruf dan angka. Konfirmasi perubahan melalui email."
+    },
+    {
+        "id": "CI025",
+        "topic": "akun",
+        "question": "Bagaimana jika lupa password?",
+        "answer": "Klik 'Lupa Password' di halaman login, masukkan email atau nomor HP yang terdaftar. Link reset password akan dikirim ke email kamu. Link berlaku selama 1 jam. Jika tidak menerima email, cek folder spam."
+    },
+    {
+        "id": "CI026",
+        "topic": "akun",
+        "question": "Bisakah satu akun digunakan di beberapa perangkat?",
+        "answer": "Ya, akun kamu bisa digunakan di beberapa perangkat secara bersamaan. Namun untuk keamanan, kami menyarankan untuk logout dari perangkat yang tidak digunakan dan mengaktifkan verifikasi dua langkah."
+    },
+    {
+        "id": "CI027",
+        "topic": "promo",
+        "question": "Di mana bisa menemukan promo dan diskon terbaru?",
+        "answer": "Promo terbaru tersedia di halaman utama aplikasi, banner 'Flash Sale', dan menu 'Promo'. Kamu juga bisa subscribe newsletter atau follow akun media sosial kami untuk mendapatkan notifikasi promo eksklusif."
+    },
+    {
+        "id": "CI028",
+        "topic": "promo",
+        "question": "Apakah ada program loyalitas atau poin reward?",
+        "answer": "Ya, kami memiliki program SmartPoints. Setiap pembelian menghasilkan poin yang bisa ditukar dengan voucher diskon. 100 poin = Rp1.000 diskon. Poin berlaku 6 bulan dan bisa dicek di menu 'Rewards' di profil kamu."
+    },
+    {
+        "id": "CI029",
+        "topic": "seller",
+        "question": "Bagaimana cara menjadi seller di platform ini?",
+        "answer": "Untuk menjadi seller, daftar melalui menu 'Buka Toko' di aplikasi. Siapkan KTP, NPWP (untuk bisnis), dan foto produk. Proses verifikasi membutuhkan 1-3 hari kerja. Berjualan gratis tanpa biaya pendaftaran."
+    },
+    {
+        "id": "CI030",
+        "topic": "seller",
+        "question": "Bagaimana sistem komisi untuk seller?",
+        "answer": "Seller dikenakan biaya layanan sebesar 1-5% per transaksi tergantung kategori produk. Tidak ada biaya bulanan atau pendaftaran. Pembayaran hasil penjualan akan ditransfer ke rekening seller setiap 7 hari kerja setelah transaksi selesai."
+    }
+]
