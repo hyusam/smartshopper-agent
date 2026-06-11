@@ -58,7 +58,7 @@ smartshopper_agent/
 ```
 ---
 
-## ⚙️ Tech Stack
+## Tech Stack
 
 | Komponen | Teknologi |
 |---|---|
